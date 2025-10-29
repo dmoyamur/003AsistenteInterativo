@@ -13,6 +13,7 @@ saludos = [
     "Super verte de nuevo por aquí",
     "Hey!!!, que bueno tenerte aquí de nuevo",
     "Súper, ya que estas aquí, hablemos",
+    
 ]
 
 repuestas={
